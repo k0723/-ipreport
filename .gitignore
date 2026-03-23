@@ -1,0 +1,28 @@
+# 가상 환경 (필수 제외)
+venv/
+env/
+.venv/
+
+# 파이썬 캐시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 환경 변수 및 비밀키 파일 (보안을 위해 필수 제외)
+.env
+*.secret
+
+# IDE 및 에디터 설정 파일 (VSCode, PyCharm 등)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS 시스템 파일 (macOS, Windows)
+.DS_Store
+Thumbs.db
+
+# Pandas 데이터 파일 (선택 사항: 대용량 데이터나 보안이 필요한 데이터를 다룰 경우)
+# *.csv
+# *.xlsx
+# *.json
